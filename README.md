@@ -1,14 +1,5 @@
 # Hi there, I'm Anastasia 👋
 
-![Do you really think that this world is real?](https://media1.tenor.com/m/G0BlZ2BsBOEAAAAC/do-you-really-think-that-this-world-is-real-rick.gif)
-
-## 👩‍💻 About Me:
-- 🧑‍🎓 I study Applied Mathematics and Computer Science with a focus on data analysis and mathematical modeling at the North Ossetian State University.
-- 🦊 In my free time, I solve problems on Kaggle and read tech articles.
-- 🌱 I’m currently learning more about neural networks and deep learning.
-- 🎨 I love combining data science with creative visualization.
-- 💬 Ask me about anything related to data science, machine learning, or my research projects!
-
 ## 🛠️ Languages and Tools:
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
