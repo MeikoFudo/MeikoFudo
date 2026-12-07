@@ -26,15 +26,6 @@ These are some of the projects that I have worked on, showcasing my skills in ma
 | **Forecasting the Number of Applicants** | ![Machine Learning](https://img.shields.io/badge/-Machine%20Learning-red) Time series analysis for forecasting the number of job applicants using historical data and statistical models. [View on GitHub](https://github.com/MeikoFudo/Forecasting-the-number-of-applicants) |
 
 
-
-
-## 🔥 My Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MeikoFudo&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MeikoFudo&theme=radical&hide_border=true" alt="" width="48%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MeikoFudo&layout=compact&theme=radical&hide_border=true" alt="Top Langs" width="48%"/>
-</p>
-
 ## 🏆 GitHub Trophies:
 ![trophy](https://github-profile-trophy.vercel.app/?username=MeikoFudo&theme=radical)
 
